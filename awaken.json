@@ -1,6 +1,27 @@
 {
   "username": "DThanh0",
-  "layout": "default",
+  "layout": "custom",
+  "widgets": [
+    "levelup",
+    "hunter",
+    "status",
+    "ladder",
+    "achievements",
+    "activity",
+    "skills",
+    "web",
+    "contribution",
+    "combat",
+    "hours",
+    "daily",
+    "oracle",
+    "contacts",
+    "runes"
+  ],
+  "socials": [
+    { "type": "facebook", "url": "https://www.facebook.com/DuyThanh107", "label": "Facebook" },
+    { "type": "github", "url": "https://github.com/DThanh0", "label": "GitHub" }
+  ],
   "theme": "solo_leveling",
   "activity": "arise",
   "icons": "brand",

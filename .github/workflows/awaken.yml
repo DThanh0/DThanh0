@@ -16,5 +16,3 @@ jobs:
       - uses: billtruong003/git-profile-awaken@main
         with:
           token: ${{ secrets.AWAKEN_TOKEN }}
-      with:
-        token: ${{secrets.AWAKEN_TOKEN}}

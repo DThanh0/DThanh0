@@ -19,12 +19,15 @@
 </p>
 
 <p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/status-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/status-light.svg"><img src="awaken/status-dark.svg" width="100%" alt="DThanh0: status window"></picture>
+</p>
+
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="awaken/ladder-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/ladder-light.svg"><img src="awaken/ladder-dark.svg" width="100%" alt="DThanh0: rank ladder"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/web-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/web-light.svg"><img src="awaken/web-dark.svg" width="49%" alt="DThanh0: stat web"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/skills-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/skills-light.svg"><img src="awaken/skills-dark.svg" width="49%" alt="DThanh0: passive skills"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/achievements-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/achievements-light.svg"><img src="awaken/achievements-dark.svg" width="100%" alt="DThanh0: achievements"></picture>
 </p>
 
 <p align="center">
@@ -32,23 +35,34 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/quest-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/quest-light.svg"><img src="awaken/quest-dark.svg" width="49%" alt="DThanh0: active quest"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/contribution-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/contribution-light.svg"><img src="awaken/contribution-dark.svg" width="49%" alt="DThanh0: contribution log"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/skills-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/skills-light.svg"><img src="awaken/skills-dark.svg" width="49%" alt="DThanh0: passive skills"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/web-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/web-light.svg"><img src="awaken/web-dark.svg" width="49%" alt="DThanh0: stat web"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/oracle-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/oracle-light.svg"><img src="awaken/oracle-dark.svg" width="49%" alt="DThanh0: oracle scroll"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/contribution-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/contribution-light.svg"><img src="awaken/contribution-dark.svg" width="49%" alt="DThanh0: contribution log"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/combat-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/combat-light.svg"><img src="awaken/combat-dark.svg" width="49%" alt="DThanh0: combat record"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/hours-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/hours-light.svg"><img src="awaken/hours-dark.svg" width="49%" alt="DThanh0: hunting hours"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="awaken/daily-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/daily-light.svg"><img src="awaken/daily-dark.svg" width="49%" alt="DThanh0: daily quest"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-str-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-str-light.svg"><img src="awaken/rune-str-dark.svg" width="24%" alt="STR: rank C"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-agi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-agi-light.svg"><img src="awaken/rune-agi-dark.svg" width="24%" alt="AGI: rank EX"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-int-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-int-light.svg"><img src="awaken/rune-int-dark.svg" width="24%" alt="INT: rank S"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-vit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-vit-light.svg"><img src="awaken/rune-vit-dark.svg" width="24%" alt="VIT: rank E"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/oracle-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/oracle-light.svg"><img src="awaken/oracle-dark.svg" width="49%" alt="DThanh0: oracle scroll"></picture>
 </p>
 
 <p align="center">
+<a href="https://www.facebook.com/DuyThanh107"><picture><source media="(prefers-color-scheme: dark)" srcset="awaken/contact-1-facebook-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/contact-1-facebook-light.svg"><img src="awaken/contact-1-facebook-dark.svg" width="24%" alt="Facebook: Facebook"></picture></a>
+<a href="https://github.com/DThanh0"><picture><source media="(prefers-color-scheme: dark)" srcset="awaken/contact-2-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/contact-2-github-light.svg"><img src="awaken/contact-2-github-dark.svg" width="24%" alt="GitHub: GitHub"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-str-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-str-light.svg"><img src="awaken/rune-str-dark.svg" width="24%" alt="STR: rank C"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-agi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-agi-light.svg"><img src="awaken/rune-agi-dark.svg" width="24%" alt="AGI: rank EX"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-int-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-int-light.svg"><img src="awaken/rune-int-dark.svg" width="24%" alt="INT: rank S"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-vit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-vit-light.svg"><img src="awaken/rune-vit-dark.svg" width="24%" alt="VIT: rank E"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-luk-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-luk-light.svg"><img src="awaken/rune-luk-dark.svg" width="24%" alt="LUK: rank E"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="awaken/rune-cha-dark.svg"><source media="(prefers-color-scheme: light)" srcset="awaken/rune-cha-light.svg"><img src="awaken/rune-cha-dark.svg" width="24%" alt="CHA: rank C"></picture>
 </p>

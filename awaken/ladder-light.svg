@@ -52,19 +52,19 @@
 <rect x="132.0" y="108" width="50.8" height="8" fill="#4b48e0" opacity="0.8"/>
 <text x="158.4" y="96" class="rank" fill="#4b48e0" text-anchor="middle">B</text>
 <text x="132.0" y="132" class="code" fill="#4a5a7c" text-anchor="middle">25%</text>
-<rect x="184.8" y="108" width="60.5" height="8" fill="#a23cd6"/><clipPath id="fs10"><path d="M184.8 108h60.5v8h-60.5Z"/></clipPath><g clip-path="url(#fs10)"><rect class="shine" x="157.6" y="108" width="27.2" height="8" fill="url(#shine)" style="animation-duration:4s"/></g>
+<rect x="184.8" y="108" width="60.5" height="8" fill="#a23cd6"/><clipPath id="fs20"><path d="M184.8 108h60.5v8h-60.5Z"/></clipPath><g clip-path="url(#fs20)"><rect class="shine" x="157.6" y="108" width="27.2" height="8" fill="url(#shine)" style="animation-duration:4s"/></g>
 <text x="216.0" y="96" class="rank" fill="#a23cd6" text-anchor="middle">A</text>
 <text x="184.8" y="132" class="code" fill="#4a5a7c" text-anchor="middle">13%</text>
-<rect x="247.3" y="108" width="86.7" height="8" fill="#a67800"/><clipPath id="fs11"><path d="M247.3 108h86.7v8h-86.7Z"/></clipPath><g clip-path="url(#fs11)"><rect class="shine" x="208.2" y="108" width="39.0" height="8" fill="url(#shine)" style="animation-duration:3.2s"/></g>
+<rect x="247.3" y="108" width="86.7" height="8" fill="#a67800"/><clipPath id="fs21"><path d="M247.3 108h86.7v8h-86.7Z"/></clipPath><g clip-path="url(#fs21)"><rect class="shine" x="208.2" y="108" width="39.0" height="8" fill="url(#shine)" style="animation-duration:3.2s"/></g>
 <text x="291.6" y="96" class="rank" fill="#a67800" text-anchor="middle">S</text>
 <text x="247.3" y="132" class="code" fill="#4a5a7c" text-anchor="middle">6%</text>
-<rect x="336.0" y="108" width="110.0" height="8" fill="#d45d0c"/><clipPath id="fs12"><path d="M336.0 108h110.0v8h-110.0Z"/></clipPath><g clip-path="url(#fs12)"><rect class="shine" x="286.5" y="108" width="49.5" height="8" fill="url(#shine)" style="animation-duration:3.2s"/></g>
+<rect x="336.0" y="108" width="110.0" height="8" fill="#d45d0c"/><clipPath id="fs22"><path d="M336.0 108h110.0v8h-110.0Z"/></clipPath><g clip-path="url(#fs22)"><rect class="shine" x="286.5" y="108" width="49.5" height="8" fill="url(#shine)" style="animation-duration:3.2s"/></g>
 <text x="392.0" y="96" class="rank" fill="#d45d0c" text-anchor="middle">SS</text>
 <text x="336.0" y="132" class="code" fill="#4a5a7c" text-anchor="middle">2%</text>
-<rect x="448.0" y="108" width="184.0" height="8" fill="#d61f45"/><clipPath id="fs13"><path d="M448.0 108h184.0v8h-184.0Z"/></clipPath><g clip-path="url(#fs13)"><rect class="shine" x="365.2" y="108" width="82.8" height="8" fill="url(#shine)" style="animation-duration:1.9s"/></g>
+<rect x="448.0" y="108" width="184.0" height="8" fill="#d61f45"/><clipPath id="fs23"><path d="M448.0 108h184.0v8h-184.0Z"/></clipPath><g clip-path="url(#fs23)"><rect class="shine" x="365.2" y="108" width="82.8" height="8" fill="url(#shine)" style="animation-duration:1.9s"/></g>
 <text x="541.0" y="96" class="rank tight" fill="#d61f45" text-anchor="middle">SSS</text>
 <text x="448.0" y="132" class="code" fill="#4a5a7c" text-anchor="middle">0.5%</text>
-<clipPath id="lx1"><rect x="634.0" y="108" width="184.0" height="8"/></clipPath><g clip-path="url(#lx1)"><rect class="flow" x="634.0" y="108" width="368.0" height="8" fill="url(#exflow)"/></g><clipPath id="fs14"><path d="M634.0 108h184.0v8h-184.0Z"/></clipPath><g clip-path="url(#fs14)"><rect class="shine" x="551.2" y="108" width="82.8" height="8" fill="url(#shine)" style="animation-duration:2.4s"/></g>
+<clipPath id="lx3"><rect x="634.0" y="108" width="184.0" height="8"/></clipPath><g clip-path="url(#lx3)"><rect class="flow" x="634.0" y="108" width="368.0" height="8" fill="url(#exflow)"/></g><clipPath id="fs24"><path d="M634.0 108h184.0v8h-184.0Z"/></clipPath><g clip-path="url(#fs24)"><rect class="shine" x="551.2" y="108" width="82.8" height="8" fill="url(#shine)" style="animation-duration:2.4s"/></g>
 <text x="727.0" y="96" class="rank" fill="#111827" text-anchor="middle">EX</text>
 <text x="634.0" y="132" class="code" fill="#4a5a7c" text-anchor="middle">0.05%</text>
 <rect class="pulse" x="194.0" y="102" width="2" height="20" fill="#1f5fd6"/>

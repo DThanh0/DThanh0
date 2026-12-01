@@ -2,7 +2,7 @@
   "login": "DThanh0",
   "level": 34,
   "overall": "A",
-  "overallPercentile": 0.885428962215705,
+  "overallPercentile": 0.8855675446448511,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 129,
+      "value": 130,
       "rank": "C",
-      "percentile": 0.7331000875860684
+      "percentile": 0.7347172209813021
     },
     {
       "code": "AGI",
-      "value": 2399,
+      "value": 2403,
       "rank": "EX",
-      "percentile": 0.99999420308837
+      "percentile": 0.999994234869775
     },
     {
       "code": "INT",
@@ -110,12 +110,12 @@
     {
       "id": "pull-shark",
       "tier": 3,
-      "value": 1879
+      "value": 1882
     },
     {
       "id": "quickdraw",
       "tier": 2,
-      "value": 16
+      "value": 18
     },
     {
       "id": "yolo",
@@ -125,7 +125,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 129
+      "value": 130
     },
     {
       "id": "unbroken",
@@ -200,7 +200,7 @@
     {
       "id": "diligent",
       "tier": 3,
-      "value": 317
+      "value": 318
     },
     {
       "id": "daily-grinder",
@@ -215,7 +215,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 0
+      "value": 2
     },
     {
       "id": "boss-slayer",
@@ -230,11 +230,16 @@
     {
       "id": "collector",
       "tier": 0,
-      "value": 0
+      "value": 2
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-30",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-11-29",
         "cleared": 0,
@@ -244,10 +249,13 @@
     "perfectDays": 0,
     "run": 0,
     "bestRun": 0,
-    "questsDone": 0,
+    "questsDone": 2,
     "bosses": [],
     "escapes": 0,
-    "kinds": []
+    "kinds": [
+      "contribute",
+      "commit"
+    ]
   },
-  "syncedAt": "2026-11-30T14:40:19.473Z"
+  "syncedAt": "2026-12-01T07:41:28.193Z"
 }

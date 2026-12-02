@@ -19,9 +19,9 @@
     },
     {
       "code": "AGI",
-      "value": 2403,
+      "value": 2428,
       "rank": "EX",
-      "percentile": 0.999994234869775
+      "percentile": 0.9999944286326701
     },
     {
       "code": "INT",
@@ -110,17 +110,17 @@
     {
       "id": "pull-shark",
       "tier": 3,
-      "value": 1882
+      "value": 1925
     },
     {
       "id": "quickdraw",
       "tier": 2,
-      "value": 18
+      "value": 14
     },
     {
       "id": "yolo",
-      "tier": 3,
-      "value": 54
+      "tier": 2,
+      "value": 30
     },
     {
       "id": "relentless",
@@ -160,7 +160,7 @@
     {
       "id": "flawless",
       "tier": 0,
-      "value": 78
+      "value": 79
     },
     {
       "id": "healer",
@@ -200,7 +200,7 @@
     {
       "id": "diligent",
       "tier": 3,
-      "value": 318
+      "value": 319
     },
     {
       "id": "daily-grinder",
@@ -215,7 +215,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 2
+      "value": 3
     },
     {
       "id": "boss-slayer",
@@ -236,6 +236,11 @@
   "quests": {
     "days": [
       {
+        "date": "2026-12-01",
+        "cleared": 1,
+        "total": 3
+      },
+      {
         "date": "2026-11-30",
         "cleared": 2,
         "total": 3
@@ -249,7 +254,7 @@
     "perfectDays": 0,
     "run": 0,
     "bestRun": 0,
-    "questsDone": 2,
+    "questsDone": 3,
     "bosses": [],
     "escapes": 0,
     "kinds": [
@@ -257,5 +262,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-01T07:41:28.193Z"
+  "syncedAt": "2026-12-02T14:25:12.838Z"
 }

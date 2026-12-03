@@ -19,9 +19,9 @@
     },
     {
       "code": "AGI",
-      "value": 2428,
+      "value": 2436,
       "rank": "EX",
-      "percentile": 0.9999944286326701
+      "percentile": 0.9999944889078205
     },
     {
       "code": "INT",
@@ -49,6 +49,13 @@
     }
   ],
   "events": [
+    {
+      "kind": "achievement",
+      "subject": "boss-slayer",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-03T18:46:49.191Z"
+    },
     {
       "kind": "achievement",
       "subject": "unbroken",
@@ -97,30 +104,23 @@
       "from": "E",
       "to": "S",
       "at": "2026-11-30T14:30:47.483Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "pull-shark",
-      "from": "0",
-      "to": "3",
-      "at": "2026-11-30T14:30:47.483Z"
     }
   ],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 3,
-      "value": 1925
+      "value": 1934
     },
     {
       "id": "quickdraw",
       "tier": 2,
-      "value": 14
+      "value": 15
     },
     {
       "id": "yolo",
       "tier": 2,
-      "value": 30
+      "value": 29
     },
     {
       "id": "relentless",
@@ -200,7 +200,7 @@
     {
       "id": "diligent",
       "tier": 3,
-      "value": 319
+      "value": 320
     },
     {
       "id": "daily-grinder",
@@ -215,12 +215,12 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 3
+      "value": 5
     },
     {
       "id": "boss-slayer",
-      "tier": 0,
-      "value": 0
+      "tier": 1,
+      "value": 1
     },
     {
       "id": "escape-artist",
@@ -230,11 +230,16 @@
     {
       "id": "collector",
       "tier": 0,
-      "value": 2
+      "value": 3
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-03",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-01",
         "cleared": 1,
@@ -254,13 +259,16 @@
     "perfectDays": 0,
     "run": 0,
     "bestRun": 0,
-    "questsDone": 3,
-    "bosses": [],
+    "questsDone": 5,
+    "bosses": [
+      "2026-11-30"
+    ],
     "escapes": 0,
     "kinds": [
       "contribute",
-      "commit"
+      "commit",
+      "mp"
     ]
   },
-  "syncedAt": "2026-12-02T14:25:12.838Z"
+  "syncedAt": "2026-12-03T18:46:49.191Z"
 }

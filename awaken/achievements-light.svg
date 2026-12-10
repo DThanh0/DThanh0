@@ -49,7 +49,7 @@
 <use href="#i-fin" x="40" y="128" width="20" height="20" fill="#1f5fd6"/>
 <text x="80" y="130" class="strong" fill="#0d1830">Pull Shark</text>
 <path transform="translate(37 166)" d="M0 3 3 0 6 3 3 6Z" fill="#1f5fd6"/><path transform="translate(47 166)" d="M0 3 3 0 6 3 3 6Z" fill="#1f5fd6"/><path transform="translate(57 166)" d="M0 3 3 0 6 3 3 6Z" fill="#1f5fd6"/>
-<text x="80" y="149" class="caption" fill="#0d1830">1,953 · MAX</text>
+<text x="80" y="149" class="caption" fill="#0d1830">1,955 · MAX</text>
 <text x="80" y="165" class="code" fill="#4a5a7c">PRS MERGED</text>
 </g>
 <g>
@@ -259,7 +259,7 @@
 <use href="#i-lock" x="242.5" y="508" width="20" height="20" fill="#4a5a7c"/>
 <text x="282.5" y="510" class="strong" fill="#4a5a7c">Quest Hunter</text>
 <path transform="translate(239.5 546)" d="M0 3 3 0 6 3 3 6Z" fill="#d5deee"/><path transform="translate(249.5 546)" d="M0 3 3 0 6 3 3 6Z" fill="#d5deee"/><path transform="translate(259.5 546)" d="M0 3 3 0 6 3 3 6Z" fill="#d5deee"/>
-<text x="282.5" y="529" class="caption" fill="#4a5a7c">15 / 50</text>
+<text x="282.5" y="529" class="caption" fill="#4a5a7c">16 / 50</text>
 <text x="282.5" y="545" class="code" fill="#4a5a7c">QUESTS CLEARED</text>
 </g>
 <g>
@@ -292,5 +292,5 @@
 <text x="80" y="605" class="caption" fill="#0d1830">6 / 7</text>
 <text x="80" y="621" class="code" fill="#4a5a7c">QUEST KINDS</text>
 </g>
-<text x="820" y="646" class="code" fill="#4a5a7c" text-anchor="end">@DThanh0 · SYNCED 2026-12-09</text>
+<text x="820" y="646" class="code" fill="#4a5a7c" text-anchor="end">@DThanh0 · SYNCED 2026-12-10</text>
 </svg>

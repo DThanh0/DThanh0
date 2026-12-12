@@ -19,9 +19,9 @@
     },
     {
       "code": "AGI",
-      "value": 2492,
+      "value": 2499,
       "rank": "EX",
-      "percentile": 0.9999948887420451
+      "percentile": 0.9999949361308836
     },
     {
       "code": "INT",
@@ -48,37 +48,22 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [
-    {
-      "kind": "achievement",
-      "subject": "flawless",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-04T23:51:00.257Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "collector",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-04T23:51:00.257Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 3,
-      "value": 1975
+      "value": 1979
     },
     {
       "id": "quickdraw",
       "tier": 2,
-      "value": 11
+      "value": 9
     },
     {
       "id": "yolo",
       "tier": 2,
-      "value": 22
+      "value": 20
     },
     {
       "id": "relentless",
@@ -158,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 3,
-      "value": 320
+      "value": 321
     },
     {
       "id": "daily-grinder",
@@ -173,7 +158,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 18
+      "value": 20
     },
     {
       "id": "boss-slayer",
@@ -193,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-11",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-10",
         "cleared": 2,
@@ -252,7 +242,7 @@
     "perfectDays": 1,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 18,
+    "questsDone": 20,
     "bosses": [
       "2026-12-07",
       "2026-11-30"
@@ -267,5 +257,5 @@
       "average"
     ]
   },
-  "syncedAt": "2026-12-11T08:29:45.567Z"
+  "syncedAt": "2026-12-12T08:42:44.932Z"
 }

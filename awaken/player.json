@@ -2,7 +2,7 @@
   "login": "DThanh0",
   "level": 34,
   "overall": "A",
-  "overallPercentile": 0.8857623154309681,
+  "overallPercentile": 0.8859532164381263,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -19,15 +19,15 @@
     },
     {
       "code": "AGI",
-      "value": 2509,
+      "value": 2512,
       "rank": "EX",
-      "percentile": 0.9999950028789335
+      "percentile": 0.9999950226882407
     },
     {
       "code": "INT",
-      "value": 42,
+      "value": 43,
       "rank": "S",
-      "percentile": 0.9780818145290098
+      "percentile": 0.9787823563840601
     },
     {
       "code": "VIT",
@@ -48,17 +48,25 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "flawless",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-15T13:17:22.218Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 3,
-      "value": 1989
+      "value": 2010
     },
     {
       "id": "quickdraw",
       "tier": 2,
-      "value": 9
+      "value": 11
     },
     {
       "id": "yolo",
@@ -102,8 +110,8 @@
     },
     {
       "id": "flawless",
-      "tier": 0,
-      "value": 79
+      "tier": 1,
+      "value": 80
     },
     {
       "id": "healer",
@@ -143,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 3,
-      "value": 316
+      "value": 317
     },
     {
       "id": "daily-grinder",
@@ -158,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 23
+      "value": 25
     },
     {
       "id": "boss-slayer",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-14",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-13",
         "cleared": 1,
@@ -252,7 +265,7 @@
     "perfectDays": 1,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 23,
+    "questsDone": 25,
     "bosses": [
       "2026-12-07",
       "2026-11-30"
@@ -267,5 +280,5 @@
       "average"
     ]
   },
-  "syncedAt": "2026-12-14T07:01:36.027Z"
+  "syncedAt": "2026-12-15T13:17:22.218Z"
 }

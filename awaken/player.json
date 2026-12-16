@@ -19,9 +19,9 @@
     },
     {
       "code": "AGI",
-      "value": 2518,
+      "value": 2522,
       "rank": "EX",
-      "percentile": 0.9999950620127707
+      "percentile": 0.9999950880131621
     },
     {
       "code": "INT",
@@ -61,7 +61,7 @@
     {
       "id": "pull-shark",
       "tier": 3,
-      "value": 2014
+      "value": 2015
     },
     {
       "id": "quickdraw",
@@ -71,7 +71,7 @@
     {
       "id": "yolo",
       "tier": 2,
-      "value": 25
+      "value": 24
     },
     {
       "id": "relentless",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 28
+      "value": 30
     },
     {
       "id": "boss-slayer",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-16",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-15",
         "cleared": 3,
@@ -268,9 +273,9 @@
       }
     ],
     "perfectDays": 2,
-    "run": 1,
+    "run": 0,
     "bestRun": 1,
-    "questsDone": 28,
+    "questsDone": 30,
     "bosses": [
       "2026-12-07",
       "2026-11-30"
@@ -285,5 +290,5 @@
       "average"
     ]
   },
-  "syncedAt": "2026-12-16T07:59:43.084Z"
+  "syncedAt": "2026-12-16T23:24:44.024Z"
 }

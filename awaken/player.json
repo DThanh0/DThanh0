@@ -51,6 +51,13 @@
   "events": [
     {
       "kind": "achievement",
+      "subject": "quest-hunter",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-27T21:24:03.489Z"
+    },
+    {
+      "kind": "achievement",
       "subject": "collector",
       "from": "1",
       "to": "2",
@@ -165,8 +172,8 @@
     },
     {
       "id": "quest-hunter",
-      "tier": 0,
-      "value": 49
+      "tier": 1,
+      "value": 50
     },
     {
       "id": "boss-slayer",
@@ -186,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-27",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-26",
         "cleared": 3,
@@ -323,9 +335,9 @@
       }
     ],
     "perfectDays": 4,
-    "run": 1,
+    "run": 0,
     "bestRun": 1,
-    "questsDone": 49,
+    "questsDone": 50,
     "bosses": [
       "2026-12-21",
       "2026-12-14",
@@ -343,5 +355,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-26T20:48:17.904Z"
+  "syncedAt": "2026-12-27T21:24:03.489Z"
 }
